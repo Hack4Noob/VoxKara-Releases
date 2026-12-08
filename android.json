@@ -1,7 +1,7 @@
 {
-  "version": "0.1.2",
-  "versionCode": 3,
-  "downloadUrl": "https://github.com/Hack4Noob/VoxKara-Releases/releases/download/android-v0.1.2/VoxKara-Android-v0.1.2.apk",
-  "sha256": "b8d6d5b2cc18b66cf71508cf8c4d420e5982ba62a0df98bf5a34db4226164361",
+  "version": "0.1.5",
+  "versionCode": 6,
+  "downloadUrl": "https://github.com/Hack4Noob/VoxKara-Releases/releases/download/android-v0.1.5/VoxKara-Android-v0.1.5.apk",
+  "sha256": "1695a8762d334189401b1ebbf5682f0e41f9dd077829c80ab1173211ae1de092",
   "notes": "Atualização do VoxKara para Android."
 }
